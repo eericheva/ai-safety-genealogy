@@ -43,8 +43,8 @@ python3 build_viz.py       # regenerates viz/*.html from data/
 
 ## Data status (as of last commit)
 
-- 323 events, 2005–2026 (2026 = H1 partial), 129 actors, 18 event-directions + 23 arXiv proxy directions + the deduplicated `_safety_corpus` attention series. **$763.6M across 79 itemized `grant_out`** (track-classified subset $680.0M).
-- **Money is kept in separate, non-summable lenses:** itemized grants (`grant_out`, $763.6M), donor annual totals (`funding_total`, e.g. OpenPhil ≈$304.5M), and — a separate lens — VC/equity into safety startups (`investment`, ≈$268.5M, **never summed** with grants). 23 generated charts (+`viz/index.html`).
+- 323 events, 2005–2026 (2026 = H1 partial), 129 actors, 18 event-directions + 23 arXiv proxy directions + the deduplicated `_safety_corpus` attention series. **$723.6M across 78 itemized `grant_out`** (track-classified subset $680.0M). On 2026-12-05 the Coefficient Giving (ex-OpenPhil) Technical AI Safety RFP, $40M in 2025, moved from `grant_out` to `program_launch`: the source states a planned budget ("We expect to spend roughly $40M on this RFP"), not an award; before that the totals read $763.6M across 79 grants.
+- **Money is kept in separate, non-summable lenses:** itemized grants (`grant_out`, $723.6M), donor annual totals (`funding_total`, e.g. OpenPhil ≈$304.5M), and — a separate lens — VC/equity into safety startups (`investment`, ≈$268.5M, **never summed** with grants). 23 generated charts (+`viz/index.html`).
 - **Verification COMPLETE:** all 63 sources (S1-S63) / 88 verification rows opened & quoted (or read in-session), 0 fabrications found. The three earlier flags (MATS founding date, CAIS annual revenue, FTX "$32M-to-AI-safety") are now **resolved with primary sources**.
 - Money by track is reliable for Open Philanthropy + LTFF (vipulnaik DB); SFF/FTX are totals/per-grant only (SFF is not track-classified — documented).
 - Publication counts are arXiv keyword proxies (noisy before a track's term exists) — shape is meaningful, exact numbers are not clean bibliometrics; the honest field-level line is the deduplicated `_safety_corpus`.

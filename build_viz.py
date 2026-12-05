@@ -141,6 +141,9 @@ TRACK_FAMILY = {
     "constitutional_ai": "Technical safety",
     "guaranteed_safe": "Technical safety",
     "mixed_technical": "Technical safety",
+    # CHANGED 2026-12-05: the Coefficient Technical AI Safety RFP row became program_launch, the
+    # first non-money event with the aggregate technical_safety bucket; same family as mixed_technical
+    "technical_safety": "Technical safety",
     "governance": "Governance & infrastructure",
     "field_building": "Governance & infrastructure",
     "disclosure_norms": "Governance & infrastructure",
@@ -1192,7 +1195,7 @@ def chart_funding_absolute(df, pubs):
     Money is ALL itemized grant_out (not just the track-classified $680M): the aggregate donor
     buckets + lone non-safety grant (NONTRACK_MONEY) have no real track, so they get one honest
     "other (untracked/aggregate)" panel (money only, no arXiv line) — the grid still totals the
-    full $763.6M, nothing dropped. Both money and arXiv are proxies (caveats 1-2)."""
+    full $723.6M, nothing dropped. Both money and arXiv are proxies (caveats 1-2)."""
     OTHER_BAND = "other (untracked/aggregate)"
     g = df[(df.event_type == "grant_out") & df.scale.notna()].copy()
     g["scale"] = g["scale"].astype(float)
@@ -1233,7 +1236,7 @@ def chart_funding_absolute(df, pubs):
                       margin=dict(t=100, l=55, r=45, b=45),
                       title="Grant money vs scientific attention, per track (small multiples)<br>"
                             "<sub>one panel per track: bars = grant money/yr USD (left), dotted line = arXiv "
-                            "papers/yr (right, LOG). All itemized grants (763.6M USD) incl. an 'other/untracked' "
+                            "papers/yr (right, LOG). All itemized grants (723.6M USD) incl. an 'other/untracked' "
                             "panel; both are proxies (caveats 1-2)</sub>")
     save(fig, "funding_absolute")
 
@@ -1559,11 +1562,11 @@ CHARTS = [
     ("alluvial_grouped.html", "Alluvial compact (era → actor-type → family)", "Variant A — ~115 orgs collapsed to 7 actor types, 17 tracks to 4 families; wide legible ribbons.", "Rolled up to 7 actor types and 4 families: blue 'foundations & strategy' is dense early/left, orange 'technical safety' gains mass on the right."),
     ("alluvial_by_era.html", "Alluvial by era (small multiples)", "Variant B — one mini-Sankey per era: actor-type → track-family.", "One panel per era — 'foundations & strategy' rules 2005-2016, then the panels flood orange with 'technical safety' from the 2020s."),
     ("alluvial_pairs.html", "Alluvial pairs (2-level Sankeys)", "Variant C — era→family and actor-type→family, two clean 2-level flows.", "Two clean flows: the field's focus shifts to technical safety over time (left); researchers/industry pull technical safety while government and institutes pull governance (right)."),
-    ("era_shift.html", "How the field shifted across eras", "Cross-era comparison (era on X): family mix (100%), actor mix (100%), money by funder ($), org births/closures.", "Across the eras: 'foundations & strategy' falls 67% to 6% while 'technical safety' rises to ~60%; government goes from nothing to 24% and industry to 26%; grant money explodes from ~$0 to ~$335M with a dominant grey government band by 2024-26."),
-    ("funding_sankey.html", "Funding Sankey (funder → track)", "Known individual grants routed from funder to research track.", "OpenPhil and SFF spread across many tracks; government institutes enter with precision — mostly field-building, evals and robustness. Routes all itemized grants (~$764M)."),
+    ("era_shift.html", "How the field shifted across eras", "Cross-era comparison (era on X): family mix (100%), actor mix (100%), money by funder ($), org births/closures.", "Across the eras: 'foundations & strategy' falls 67% to 6% while 'technical safety' rises to ~60%; government goes from nothing to 24% and industry to 25%; grant money explodes from ~$0 to ~$295M with a dominant grey government band by 2024-26."),
+    ("funding_sankey.html", "Funding Sankey (funder → track)", "Known individual grants routed from funder to research track.", "OpenPhil and SFF spread across many tracks; government institutes enter with precision — mostly field-building, evals and robustness. Routes all itemized grants (~$724M)."),
     ("funding_sankey_era.html", "Funding routing (era → funder → track)", "Same grants, 3 structural levels. Recipient-org is not a clean column, so it is not a level.", "The same grants with an era level — the mass of money shifts into 2024-2026, and the new government institutes feed evals/field-building/robustness."),
-    ("funding_absolute.html", "Funding vs attention by track (small multiples)", "One mini-panel per track: grant money/yr (bars, left axis) + arXiv attention (dotted line, right axis = log). All itemized grants ($763.6M) incl. a grey 'other (untracked/aggregate)' panel. Both are proxies.", "One panel per track: interpretability is a steep attention line over tiny money bars (attention far ahead of money), evals is a wall of 2024-25 bars, AI control has money before its attention lifts."),
-    ("funding_ranked.html", "Money by funder, ranked", "One horizontal bar per funder, sorted by canonical total, log axis, coloured by type (philanthropy/government/corporate) + VC/equity as a 4th group. Equity is a SEPARATE lens — never summed with grants.", "One bar per funder by type — philanthropy (OpenPhil $304.5M, SFF $144M...), government (UK AISI ~$159M, ARIA $74M...), corporate, and a separate VC/equity group (~$268M) never summed with the $763.6M of grants."),
+    ("funding_absolute.html", "Funding vs attention by track (small multiples)", "One mini-panel per track: grant money/yr (bars, left axis) + arXiv attention (dotted line, right axis = log). All itemized grants ($723.6M) incl. a grey 'other (untracked/aggregate)' panel. Both are proxies.", "One panel per track: interpretability is a steep attention line over tiny money bars (attention far ahead of money), evals is a wall of 2024-25 bars, AI control has money before its attention lifts."),
+    ("funding_ranked.html", "Money by funder, ranked", "One horizontal bar per funder, sorted by canonical total, log axis, coloured by type (philanthropy/government/corporate) + VC/equity as a 4th group. Equity is a SEPARATE lens — never summed with grants.", "One bar per funder by type — philanthropy (OpenPhil $304.5M, SFF $144M...), government (UK AISI ~$159M, ARIA $74M...), corporate, and a separate VC/equity group (~$268M) never summed with the $723.6M of grants."),
     ("cumulative_funding.html", "Cumulative money by funder type", "Cumulative $ over time, grants stacked by type (philanthropy/government/corporate) — the money explosion & government takeover from 2023; VC/equity as a dotted separate-lens line, never summed.", "Through 2020 it is almost entirely one blue philanthropy artery; from 2023 the orange government band explodes as national institutes arrive. The dotted green VC line (~$268M) is a separate lens, never summed."),
     ("funding_dotstrip.html", "Funding dot-strip (when & how big)", "x=year, y=funder (sorted by total), dot area ~ that year's $, colour=type; VC/equity rounds as diamonds. Shows when each funder acted and the size of each move.", "OpenPhil is active almost every year; the government cluster is unmistakable in 2023-2025 and VC rounds appear as green diamonds from 2023 — philanthropy carried the field alone until the state and market arrived together."),
     ("track_radar.html", "Track money footprint (radar)", "Total grant $ per track on ONE log axis. Caveat: single-metric, not multi-axis.", "Tracks' money footprint on a single log axis — deliberately one metric (money), since multi-metric radars mislead across scales."),

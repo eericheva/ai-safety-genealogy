@@ -6,12 +6,12 @@ Rows: **323** · actors: **129** · tracks: **18** · years: **2005–2026**
 
 | event_type | n |
 | --- | --- |
-| grant_out | 79 |
+| grant_out | 78 |
 | founded | 71 |
 | statement | 51 |
 | funding_total | 38 |
 | publication | 36 |
-| program_launch | 28 |
+| program_launch | 29 |
 | pivot | 11 |
 | investment | 5 |
 | closed | 3 |
@@ -21,9 +21,9 @@ Rows: **323** · actors: **129** · tracks: **18** · years: **2005–2026**
 
 | funder | total_$ | n_grants |
 | --- | --- | --- |
-| Open Philanthropy | $176,768,345 | 23 |
 | UK AI Safety Institute | $159,000,000 | 2 |
 | SFF | $144,043,000 | 6 |
+| Open Philanthropy | $136,768,345 | 22 |
 | ARIA | $74,000,000 | 1 |
 | FLI | $39,013,764 | 14 |
 | Canadian AI Safety Institute (CAISI) | $36,500,000 | 1 |
@@ -42,7 +42,7 @@ Rows: **323** · actors: **129** · tracks: **18** · years: **2005–2026**
 | Founders Pledge | $806,770 | 2 |
 | Effektiv Spenden | $183,845 | 1 |
 
-Total individual grant $ mapped: **$763,625,573** across 79 grants.
+Total individual grant $ mapped: **$723,625,573** across 78 grants.
 
 ## Donor yearly totals — funding_total[mixed_technical] (OpenPhil + LTFF)
 
