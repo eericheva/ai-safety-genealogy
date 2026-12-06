@@ -1,11 +1,14 @@
 # Corrections, early December 2026
 
-Corrections made on 5 and 6 December 2026 after the owner's review of the lab histories (the Lab History Debts list).
-Each line names its source or the decision behind it; nothing was added that the source does not print.
+Made on 5 and 6 December 2026. Writing histories of individual AI safety labs turned up rows that disagreed with
+their sources or appeared twice. Cases that needed checking went on the Lab History Debts list, and the Lab History
+Debt IDs below are its entries. "Owner's decision" means the repository author decided the case after reading the
+source. Every row names the source it was checked against or that decision, and no figure was entered that its
+source does not print.
 
-On the site, the Field Genealogy charts already include them. The Mid-2026 dashboard does not yet: its money
-and per-direction charts are still the August 2026 build, and the corrections below are in the Genealogy Hub's
-money registry, from which the next build of the dashboard will be made.
+Only the first table reaches the charts on the site: the Field Genealogy charts were rebuilt from the corrected
+events.csv. The other tables correct the Mid-2026 money registry in the Genealogy Hub, the author's Notion copy of
+this data. The Mid-2026 dashboard's money charts are still the August 2026 build and do not include them yet.
 
 ## Field Genealogy (data/events.csv)
 
@@ -15,9 +18,9 @@ money registry, from which the next build of the dashboard will be made.
 | CARMA founded | 2024 | 2023: the Future of Life Foundation's 990 for tax year 2023 says "FLF INCUBATED CARMA, A NONPROFIT FISCALLY SPONSORED PROJECT" | [ProPublica, FLF 990](https://projects.propublica.org/nonprofits/full_text/202621349349313192/IRS990) |
 | EU AI Office GPAI evaluation tender, July 2025 | EUR 9.08M, $9,806,400 | EUR 9.33M, $10,076,400 (contract notice 450513-2025; EUR 9.08M was the estimate of the prior information notice 272332-2025; result notice 864574-2025 totals EUR 7,373,017.50) | [TED 450513-2025](https://ted.europa.eu/en/notice/-/detail/450513-2025) |
 | Effektiv Spenden -> SaferAI, EUR 170,227 | from the 'Ensuring Safe AI' fund, H1 2025 | allocation of funds from H1/2025: 100% from 'Ensuring Safe AI' and 50% from 'Safeguarding the Future', forwarded August 2025; amount unchanged | [effektiv-spenden.org](https://effektiv-spenden.org/en/blog/270-000-an-saferai-und-das-rand-meselsons-center/) |
-| Forecasting Research Institute founded | missing | added, October 2022 ("since its founding in October 2022") | [forecastingresearch.org/transparency](https://forecastingresearch.org/transparency) |
+| Forecasting Research Institute founded | not in the data | added, October 2022 ("since its founding in October 2022") | [forecastingresearch.org/transparency](https://forecastingresearch.org/transparency) |
 
-Totals after these corrections: 324 events (was 323), 130 actors (was 129), itemized grants $723,895,573 across 78 grants (was $723,625,573; before the RFP change of 2026-12-05, $763,625,573 across 79). The Field Genealogy charts were rebuilt from the corrected file.
+Totals after these corrections: 324 events (was 323), 130 actors (was 129), itemized grants $723,895,573 across 78 grants (was $723,625,573; before the RFP change of 2026-12-05, $763,625,573 across 79).
 
 ## Mid-2026 money registry: rows removed
 
